@@ -1,0 +1,1 @@
+"""Project-wide permission helpers."""
